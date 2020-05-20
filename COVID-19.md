@@ -7,3 +7,5 @@
 * [Wolfram - Epidemic Data for Novel Coronavirus COVID-19](https://datarepository.wolframcloud.com/resources/Epidemic-Data-for-Novel-Coronavirus-COVID-19)
 
 
+Videos
+* [Epidemiologist Larry Brilliant on Where We Go from Here (May 10, 2020)](https://www.youtube.com/watch?v=LMbIiqgRtHQ)
